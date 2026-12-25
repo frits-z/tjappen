@@ -2,7 +2,7 @@
 title: Quick Pickled Red Cabbage
 date: 2026-09-27
 description: Crisp and tangy quick pickled red cabbage infused with garlic and cumin seeds.
-cover: cover.jpg
+cover: 47638.jpg
 time_active: 15
 time_total: 45
 servings: 8
