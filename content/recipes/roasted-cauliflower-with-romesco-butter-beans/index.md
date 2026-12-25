@@ -2,7 +2,7 @@
 title: Roasted Cauliflower with Romesco butter beans
 date: 2026-12-25
 description: ''
-cover: ''
+cover: 47634.jpg
 time_active: 20
 time_total: 45
 servings: 2
