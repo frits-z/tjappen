@@ -1,7 +1,7 @@
 ---
 title: Roasted Cauliflower with Romesco butter beans
 date: 2026-12-25
-description: ''
+description: Lightly charred cauliflower meets velvety butter beans in a bold, smoky, nutty Romesco sauce.
 cover: 47634.jpg
 time_active: 20
 time_total: 45
@@ -36,7 +36,8 @@ ingredients:
   - '# Garnish'
   - 1 | Parsley (small bush)
   - Olive oil
-notes: []
+notes:
+  - Leftover cauliflower can be used for a different recipe.
 rating: 4.1
 author: Frits
 source: ''
